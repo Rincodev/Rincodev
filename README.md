@@ -29,16 +29,6 @@
 
 ---
 
-## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Rincodev&theme=nightowl&show_icons=true)  
-![](https://nirzak-streak-stats.vercel.app/?user=Rincodev&theme=nightowl)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rincodev&layout=compact&theme=nightowl)  
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Rincodev&limit=5&theme=nightowl&combine_all_yearly_contributions=true)  
-
----
-
 ## 📌 Featured Projects
 - [**FireLog-Insight**](https://github.com/Rincodev/Firelog-Insight) – Firewall log analysis tool (WPF, .NET, MySQL/PostgreSQL, Charts, Export)
 - [**List2Folder**](https://github.com/Rincodev/List2Folder) – turn Spotify / YouTube Music playlists into a local folder by matching tracks in your library. 
