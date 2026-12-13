@@ -1,6 +1,6 @@
 # 💫 About Me:
 # 💻 Bohdan Yatsenko  
-**Middle IT Support 
+## Middle IT Support 
 📍 Prague, Czech Republic | 🎓 Student @ SPŠE Úžlabina (IT – Cybersecurity & Networking)  
 🔒 Cybersecurity Specialist | ⚡ Reverse Engineering | 🛠️ System Administration  
 
